@@ -10,4 +10,4 @@ scikit_learn==1.6.0
 scipy==1.14.1
 seaborn==0.13.2
 setuptools >= 70.0.0
-streamlit==1.41.1
+streamlit==1.54.0
